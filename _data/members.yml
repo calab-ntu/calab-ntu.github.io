@@ -44,11 +44,6 @@
   bio:
     - "My research focuses on the theoretical dynamics of wave dark matter, complemented by a secondary specialization in numerical simulations for magnetohydrodynamics (MHD)."
 
-- english_name: Jr-Hua Stephen Lien
-  role: "doctoral"
-  status: "current"
-  image: "/assets/img/member/undecided.webp"
-
 - english_name: "Bin-Chian Wu"
   role: "doctoral"
   status: "current"
@@ -118,11 +113,13 @@
 
 - english_name: "Yuan-Ming Hsu"
   role: "master"
-  status: "current"
+  status: "previous"
   native_name: "許淵明"
   image: "/assets/img/member/yuanming.webp"
   email: "technic960183@gmail.com"
   github: "technic960183"
+  begin: 2024
+  end: 2026
   bio:
     - "Developing regression tests"
     - "Code maintenance"
